@@ -5,89 +5,85 @@
 </div>
 
 <h1 align="center">Hi 👋, I'm Khaja Shareque</h1>
-
-<h3 align="center">
-  Azure Cloud & Infrastructure Engineer<br/>
-  Azure | Kubernetes | Terraform | Azure DevOps
-</h3>
+<h3 align="center">Azure Cloud & Infrastructure Engineer | Azure | Kubernetes | Terraform | Azure DevOps</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=38BDF8&center=true&vCenter=true&width=900&lines=Azure+Cloud+Engineer;Infrastructure+%7C+Networking+%7C+Monitoring;Kubernetes+%7C+Docker+%7C+AKS;Terraform+%7C+Infrastructure+as+Code;Azure+DevOps+%7C+CI%2FCD+Pipelines;Cloud+Operations+%7C+Troubleshooting" alt="Animated typing text" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/khaja-shareque-7b61a323b">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:khajashareq@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/shareq67?tab=repositories">
-    <img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Projects" />
-  </a>
+  <a href="https://www.linkedin.com/in/khaja-shareque-7b61a323b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:khajashareq@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/shareq67?tab=repositories"><img src="https://img.shields.io/badge/Explore_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub projects" /></a>
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shareq67&style=for-the-badge&color=2563EB" alt="Profile views" />
-</p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=shareq67&style=for-the-badge&color=2563EB" alt="Profile views" /></p>
 
 ---
 
-## 👨‍💻 Professional Summary
+## 👨‍💻 About Me
 
-Azure Cloud Engineer with **3+ years of experience** in Azure infrastructure, cloud operations, monitoring, and production support. Experienced in supporting cloud environments, investigating infrastructure issues, and working with Azure networking, compute, security, and container platforms.
+Azure Cloud Engineer with **3+ years of experience** in Azure infrastructure, cloud operations, monitoring, and production support. I work across cloud compute, networking, security, container platforms, and operational troubleshooting.
 
-My current technical focus is strengthening **Azure Cloud with Kubernetes (AKS), Azure DevOps CI/CD, and Terraform** through practical implementation and troubleshooting.
+I enjoy understanding how infrastructure works end-to-end: from provisioning and networking to deployment, monitoring, and incident investigation. My approach is hands-on, automation-focused, and grounded in practical problem-solving.
 
 ## 🧩 Core Technical Skills
 
-| Category | Technologies |
+| Domain | Technologies |
 |---|---|
-| Cloud Platform | Microsoft Azure, Azure VMs, Storage, ACR, App Services |
+| Cloud | Microsoft Azure, Virtual Machines, Storage, ACR, App Services |
 | Infrastructure as Code | Terraform |
 | Containers | Docker, Kubernetes, Azure Kubernetes Service (AKS), Helm |
 | CI/CD | Azure DevOps Pipelines, Git, GitHub, Jenkins |
-| Networking | VNets, Subnets, NSGs, Route Tables, VNet Peering, Application Gateway, Azure Firewall |
+| Networking | VNets, Subnets, NSGs, Route Tables, Peering, Application Gateway, Azure Firewall |
 | Monitoring | Azure Monitor, Log Analytics, KQL, Prometheus, Grafana |
-| Security | Azure Key Vault, NSGs, WAF, Private Endpoints |
+| Security | Azure Key Vault, WAF, Private Endpoints |
 | Operating Systems | Linux, Windows |
 
-## 🛠️ Tech Stack
+## 🛠️ Technology Stack
 
 <p align="center">
-  <a href="https://learn.microsoft.com/azure/"><img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" /></a>
-  <a href="https://developer.hashicorp.com/terraform/docs"><img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" /></a>
-  <a href="https://kubernetes.io/docs/"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" /></a>
-  <a href="https://docs.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /></a>
-  <a href="https://learn.microsoft.com/azure/devops/"><img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps" /></a>
-  <a href="https://git-scm.com/doc"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
-  <a href="https://grafana.com/docs/"><img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" /></a>
-  <a href="https://prometheus.io/docs/"><img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" /></a>
+  <img src="https://skillicons.dev/icons?i=azure,terraform,docker,kubernetes,git,github,jenkins,grafana,prometheus,linux" alt="Technology stack icons" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps" />
+  <img src="https://img.shields.io/badge/Log_Analytics-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Log Analytics" />
 </p>
 
-## 🚀 Featured Projects
+## 🚀 Featured Project
 
-### ☁️ Azure Enterprise Platform Lab
-A practical Azure infrastructure lab focused on networking foundations, reusable Terraform configuration, and environment-based cloud deployment.
+### ☁️ [Azure Enterprise Cloud Platform Lab](https://github.com/shareq67/azure-enterprise-platform-lab)
 
-### ⚙️ Azure DevOps CI/CD
-Building automated pipeline workflows for application build, validation, and deployment.
+A cost-conscious, hands-on Azure platform engineering lab built to practice enterprise-style infrastructure foundations and delivery workflows.
 
-### ☸️ Kubernetes & AKS Practice
-Hands-on Kubernetes labs covering Pods, Deployments, Services, namespaces, configuration, and troubleshooting.
+**What the lab covers**
+- Terraform-based remote state bootstrap using Azure Storage and identity-based access.
+- Reusable Terraform networking module and an initial hub/workload VNet foundation.
+- Network segmentation with subnets, NSGs, and VNet peering.
+- Azure DevOps YAML pipeline workflow for Terraform formatting, validation, plan generation, approval, and apply.
+- Kubernetes Deployment and Service manifests as part of the evolving application-platform work.
+- Deployment guidance, architecture notes, cost controls, and GitHub security hygiene.
 
-### 📊 Azure Monitoring & Troubleshooting
-Practical monitoring investigations using Azure Monitor, Log Analytics, KQL, alerts, and operational troubleshooting.
+**Engineering principles:** modular IaC, controlled changes, secure state handling, cost awareness, and documented deployment steps.
 
-> Project repositories and implementation details will be added as each lab is completed.
+<sub>Portfolio lab in active development. The initial implemented scope is state bootstrap and networking foundation; later platform stages are planned, not represented as a live production deployment.</sub>
 
-## 🔍 Troubleshooting & Operations
+## 🧭 Learning Roadmap & Current Goals
+
+I'm following a focused **depth-over-breadth** roadmap to strengthen three core engineering capabilities:
+
+1. **Azure Cloud + Kubernetes (AKS)** — infrastructure architecture, networking, workload operations, scaling, and troubleshooting.
+2. **Azure DevOps + CI/CD** — YAML pipelines, build and release workflows, approvals, artifacts, and deployment automation.
+3. **Terraform + IaC** — reusable modules, remote state, environment separation, plan/apply workflows, and infrastructure lifecycle management.
+
+**Practical outcome:** bring these three areas together in an end-to-end Azure platform project, from infrastructure provisioning to application delivery and operational monitoring.
+
+## 🔍 Operations & Troubleshooting
 
 - Azure VM availability, performance, and resource health
 - VNet, subnet, NSG, routing, and connectivity investigations
-- Application Gateway health probes and backend health
-- AKS workload health, Pods, Services, events, and logs
-- Terraform plan/apply errors and infrastructure changes
+- Application Gateway backend health and probe troubleshooting
+- AKS Pods, Deployments, Services, events, and application connectivity
+- Terraform formatting, validation, planning, and deployment issues
 - Azure Monitor alerts, Log Analytics, and KQL investigations
 - Incident analysis, documentation, and operational follow-up
 
@@ -99,35 +95,22 @@ Practical monitoring investigations using Azure Monitor, Log Analytics, KQL, ale
 - Microsoft Certified: Azure Fundamentals (AZ-900)
 - AWS Certified Cloud Practitioner
 
-## 🎯 Current Focus
-
-- Deepening Azure infrastructure and AKS skills
-- Building reliable Azure DevOps CI/CD pipelines
-- Practicing Terraform-based infrastructure provisioning
-- Improving production troubleshooting and monitoring skills
-
 ## 📊 GitHub Activity
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=shareq67&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shareq67&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
+<p align="center"><img src="https://streak-stats.demolab.com?user=shareq67&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" /></p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=shareq67&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/khaja-shareque-7b61a323b">LinkedIn</a> •
   <a href="https://github.com/shareq67">GitHub</a> •
   <a href="mailto:khajashareq@gmail.com">Email</a>
 </p>
-
-<p align="center">
-  <strong>Building cloud skills through hands-on practice, automation, and troubleshooting.</strong>
-</p>
+<p align="center"><strong>Learn by building. Improve by troubleshooting. Engineer with purpose.</strong></p>
 
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:2563EB,100:0F172A&height=120&section=footer&animation=twinkling" alt="Animated blue footer" />
